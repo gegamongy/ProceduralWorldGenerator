@@ -13,16 +13,16 @@ extends Node2D
 	"10. Landmass Water Biome Detail"
 ) var world_gen_step: int
 
-var landmassMap = preload('res://01 - landmass_map/LandmassGenerator.tscn')
-var faultlineMap = preload('res://02 - faultline_map/FaultlineGenerator.tscn')
-var landmassFaultlineComposite = preload('res://03 - landmass_faultline_composite/LandmassFaultlineComposite.tscn')
-var humidityMap = preload('res://04 - humidity_map/HumidityMap.tscn')
-var rainfallMap = preload("res://05 - rainfall_map/RainfallMap.tscn")
-var biomeGenerator = preload('res://06 - BiomeGenerator/BiomeGenerator.tscn')
-var waterBiomeUniqueColors = preload('res://07 - WaterBiomeUniqueColors/WaterBiomeUniqueColors.tscn')
-var waterBiomeLevel = preload("res://08 - WaterBiomeLevel/WaterBiomeLevel.tscn")
-var landmassFlatWaterBiomes = preload('res://09 - landmass_flat_water_biomes/LandmassFlatWaterBiomes.tscn')
-var landmassWaterBiomeTextures = preload("res://10 - WaterBiomeTextures/WaterBiomeTextures.tscn")
+var landmassMap = preload('res://1 - LandmassMap/LandmassGenerator.tscn')
+var faultlineMap = preload('res://2 - FaultlineMask/FaultlineGenerator.tscn')
+var landmassFaultlineComposite = preload('res://3 - LandmassWithMountainRanges/LandmassFaultlineComposite.tscn')
+var humidityMap = preload('res://4 - HumidityMap/HumidityMap.tscn')
+var rainfallMap = preload("res://5 - RainfallMap/RainfallMap.tscn")
+var biomeGenerator = preload('res://6 - BiomeGenerator/BiomeGenerator.tscn')
+var waterBiomeUniqueColors = preload('res://7 - WaterBiomeUniqueColors/WaterBiomeUniqueColors.tscn')
+var waterBiomeLevel = preload("res://8 - WaterBiomesAverageAltitudes/WaterBiomeLevel.tscn")
+var landmassFlatWaterBiomes = preload('res://9 - LandmassWithFlatWaterBiomes/LandmassFlatWaterBiomes.tscn')
+var landmassWaterBiomeTextures = preload("res://10 - LandmassWithWaterBiomeTextures/WaterBiomeTextures.tscn")
 
 var current_index = 0
 var world_gen_functions = []

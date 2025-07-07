@@ -31,10 +31,10 @@ func generate_rainfall_map():
 	img.save_png('res://Images/RainfallMap.png')
 	var image_texture = ImageTexture.create_from_image(img)
 	
-	var path = 'res://Images/RainfallMaps.tres'
+	var path = 'res://Images/RainfallMap.tres'
 	
 	ResourceSaver.save(image_texture, path)
-	print('Saved RainfallMaps.tres')
+	print('Saved RainfallMap.tres')
 	emit_signal('process_complete')
 	
 	

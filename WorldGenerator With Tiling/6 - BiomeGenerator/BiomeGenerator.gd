@@ -2,8 +2,6 @@ extends WorldGenProcess
 
 @onready var subviewports = get_node("Subviewports").get_children()
 
-@onready var view_rect = get_node("MarginContainer/BiomeColors2")
-
 @export var hum_desert_tundra_flag: float = 0.27
 @export var hum_tundra_grass_flag: float = 0.33
 @export var hum_grass_dryf_flag: float = 0.55
@@ -27,8 +25,8 @@ var rects = []
 var mats = []
 
 func _ready():
-	rainfall = load("res://Images/RainfallMaps.tres") #rainfall map
-	humidity = load("res://Images/HumidityMaps.tres") #humidity map
+	rainfall = load("res://Images/RainfallMap.tres") #rainfall map
+	humidity = load("res://Images/HumidityMap.tres") #humidity map
 	altitude = load("res://Images/LandmassesWithFaultlineDetail.tres") #altitude map
 	
 	set_viewport_size()

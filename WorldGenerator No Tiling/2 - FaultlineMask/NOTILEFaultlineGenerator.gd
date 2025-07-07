@@ -61,5 +61,5 @@ func generateLandmassMap():
 	var path = 'res://Images/FaultlineMap.tres'
 	
 	ResourceSaver.save(image_texture, path)
-	print('Saved FaultlineMaps.tres')
+	print('Saved FaultlineMap.tres')
 	emit_signal('process_complete')

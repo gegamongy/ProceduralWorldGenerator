@@ -33,7 +33,7 @@ func generate_rainfall_map():
 	var path = 'res://Images/HumidityMap.tres'
 	
 	ResourceSaver.save(image_texture, path)
-	print('Saved HumidityMaps.tres')
+	print('Saved HumidityMap.tres')
 	emit_signal('process_complete')
 	
 	
