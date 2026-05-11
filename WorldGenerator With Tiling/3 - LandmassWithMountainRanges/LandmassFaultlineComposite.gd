@@ -16,8 +16,8 @@ var tex
 var material: ShaderMaterial 
 
 func _ready():
-	landmass = load('res://Images/LandmassMaps.tres')
-	faultline = load("res://Images/FaultlineMaps.tres")
+	landmass = load('res://Images/LandmassMap.tres')
+	faultline = load("res://Images/FaultlineMap.tres")
 	mountains = load("res://3 - LandmassWithMountainRanges/mountain_biome_noise_texture.tres")
 	hills = load("res://3 - LandmassWithMountainRanges/rolling_hills_noise_texture.tres")
 

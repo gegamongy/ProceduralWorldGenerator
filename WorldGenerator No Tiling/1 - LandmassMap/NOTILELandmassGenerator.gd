@@ -78,7 +78,7 @@ func generateLandmassMap():
 	
 	image.save_png('res://Images/LandmassMap.png')
 	
-	print('Saved LandmassMaps.tres')
+	print('Saved LandmassMap.tres')
 	emit_signal('process_complete')
 	
 	

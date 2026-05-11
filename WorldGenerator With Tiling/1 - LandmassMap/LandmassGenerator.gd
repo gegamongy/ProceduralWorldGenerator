@@ -89,8 +89,8 @@ func generateLandmassMap():
 	var images_array = Texture2DArray.new()
 	images_array.create_from_images(images)
 	
-	var path = 'res://Images/LandmassMaps.tres'
+	var path = 'res://Images/LandmassMap.tres'
 	ResourceSaver.save(images_array, path)
 	
-	print('Saved LandmassMaps.tres')
+	print('Saved LandmassMap.tres')
 	emit_signal('process_complete')

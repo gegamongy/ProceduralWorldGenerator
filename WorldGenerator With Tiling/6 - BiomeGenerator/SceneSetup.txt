@@ -44,4 +44,4 @@
 
 6. For ColorRect10 turn on Display Biome Colors to show Biome Colors.
 
-5. Ensure all paths are correct and run the scene to save all images to the Images folder. 
+7. Ensure all paths are correct and run the scene to save all images to the Images folder. 

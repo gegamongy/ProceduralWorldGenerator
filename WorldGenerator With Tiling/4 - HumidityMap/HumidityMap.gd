@@ -42,10 +42,10 @@ func generate_rainfall_map():
 	var images_array = Texture2DArray.new()
 	images_array.create_from_images(images)
 	
-	var path = 'res://Images/HumidityMaps.tres'
+	var path = 'res://Images/HumidityMap.tres'
 	
 	ResourceSaver.save(images_array, path)
-	print('Saved HumidityMaps.tres')
+	print('Saved HumidityMap.tres')
 	emit_signal('process_complete')
 	
 	

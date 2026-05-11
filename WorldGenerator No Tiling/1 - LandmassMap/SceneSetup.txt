@@ -16,7 +16,7 @@
 	- Island Outer Falloff - Make a new GradientTexture2D to control how the outer Islands taper off into the ocean.
 		- In the "Fill" tab, set "fill" to Square
 	- Island Inner Falloff - Make a new GradientTexture2D to control how the island texture mixes with the continent texture.
-		- In the "Fill" tab, set "fill" to Raidal
+		- In the "Fill" tab, set "fill" to Radial
 
 6. Save each of those NoiseTexture2Ds and GradientTexture2Ds with the following paths so that the LandmassGenerator script sets the parameters correctly every time:
 	
