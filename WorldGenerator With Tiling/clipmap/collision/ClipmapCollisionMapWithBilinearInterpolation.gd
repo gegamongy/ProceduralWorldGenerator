@@ -40,7 +40,7 @@ func update_collision_shape():
 	for i in faces.size():
 		var vertex = faces[i]
 		var global_vert = (vertex * terrain_scale + global_position ) / (terrain_scale)
-		faces[i].y = get_height(global_vert.x, global_vert.z)
+		faces[i].y = get_height(global_vert.x, global_vert.z) / (terrain_scale)
 	shape.set_faces(faces)
 
 
